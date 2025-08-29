@@ -1,0 +1,150 @@
+body {
+  margin: 0;
+  padding: 2rem 1rem; /* padding lateral para evitar que toque los bordes en móviles */
+  font-family: "Segoe UI", sans-serif;
+  background: #f4f4f8;
+  color: #333;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.container {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 100%;
+  margin: 0 auto; /* centrado horizontal en pantallas grandes */
+  box-sizing: border-box;
+}
+
+h1 {
+  font-size: 2rem; /* un poco más grande */
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.form label {
+  display: block;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.form input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 1.5rem;
+  padding: 0.85rem;
+  background: #0044cc;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  width: 100%;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #0033aa;
+}
+
+.contador {
+  text-align: center;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+a {
+  display: inline-block;
+  background-color: #1a73e8;
+  color: white;
+  padding: 0.8rem 1.4rem;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: background-color 0.2s ease;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+}
+@media (min-width: 701px) {
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+  body {
+    width: 100%;
+  }
+  .container {
+    width: 100%;
+    padding: 2rem 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .form label {
+    font-size: 1.05rem;
+  }
+
+  .form input,
+  button {
+    font-size: 1.05rem;
+    padding: 0.85rem;
+  }
+
+  .contador {
+    font-size: 1.3rem;
+  }
+}
+.introduccion,
+.datos-transferencia {
+  margin-bottom: 25px;
+}
+
+.introduccion ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.introduccion li {
+  margin-bottom: 8px;
+}
+
+.datos-transferencia {
+  background: #e3f2fd;
+  border-left: 6px solid #1a73e8;
+  padding: 15px 20px;
+  border-radius: 8px;
+}
+
+.datos-transferencia h3 {
+  margin-top: 0;
+  color: #0d47a1;
+}
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #333;
+  color: white;
+  margin-top: 3rem;
+}
